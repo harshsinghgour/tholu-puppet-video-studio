@@ -1,0 +1,32 @@
+{
+  "_comment": "Shot-by-shot reconstruction of the reference Kevat Prasang reel. Generate shots/NN.* with prompt_library.md (shot type in _prompt), drop in song.mp3, render.",
+  "output": "kevat_prasang_reel.mp4",
+  "width": 1080, "height": 1920, "fps": 30,
+  "audio": "song.mp3", "audio_start": 0, "duration": 64.4,
+  "snap_to_beats": true,
+  "stage_ledge": {"enabled": true, "height": 0.18},
+  "shots": [
+    {"src": "shots/01_boat_hook.png",       "start": 0.0,  "end": 1.9,  "motion": "breathe", "reflection": {"mode": "cosmic", "waterline": 0.5}, "overlays": ["birds"], "transition_in": "cut", "_prompt": "C1 KEVAT+RAM"},
+    {"src": "shots/02_ghat_arrival.mp4",    "start": 1.9,  "end": 10.0, "motion": "none", "overlays": ["birds"], "transition_in": "cut", "_prompt": "C2 LAKSHMAN SITA RAM KEVAT"},
+    {"src": "shots/03_feet_washing.mp4",    "start": 10.0, "end": 14.9, "motion": "push_in", "motion_amount": 0.5, "transition_in": {"type": "diya_fade", "dur": 0.8}, "_prompt": "C3"},
+    {"src": "shots/04_family.png",          "start": 14.9, "end": 17.5, "motion": "breathe", "transition_in": "cut", "_prompt": "C4 KEVAT WIFE + SON"},
+    {"src": "shots/05_departure.png",       "start": 17.5, "end": 20.6, "motion": "pan_left", "overlays": ["birds"], "transition_in": "cut", "_prompt": "C5"},
+    {"src": "shots/06_sunset_journey.mp4",  "start": 20.6, "end": 26.4, "motion": "none", "reflection": {"mode": "cosmic", "waterline": 0.5}, "transition_in": {"type": "tree_wipe", "dur": 1.2}, "_prompt": "C1 all four in boat"},
+    {"src": "shots/07_inverse_reversal.png","start": 26.4, "end": 31.0, "motion": "breathe", "reflection": {"mode": "inverse", "waterline": 0.55}, "transition_in": "cut", "_prompt": "C6"},
+    {"src": "shots/08_ring_offer.mp4",      "start": 31.0, "end": 41.5, "motion": "none", "overlays": ["embers"], "transition_in": {"type": "diya_fade", "dur": 0.8}, "_prompt": "C7"},
+    {"src": "shots/09_service_montage.mp4", "start": 41.5, "end": 46.8, "motion": "none", "reflection": {"mode": "cosmic", "waterline": 0.6}, "overlays": ["birds"], "transition_in": {"type": "tree_wipe", "dur": 1.2}, "_prompt": "C8 SAGE"},
+    {"src": "shots/10_cosmic_resolution.png","start": 46.8, "end": 52.0, "motion": "breathe", "overlays": ["stars", "floating_diyas"], "transition_in": {"type": "diya_fade", "dur": 0.8}, "_prompt": "C9"},
+    {"src": "shots/11_together_boat.png",   "start": 52.0, "end": 58.5, "motion": "breathe", "reflection": {"mode": "cosmic", "waterline": 0.5}, "overlays": ["birds"], "transition_in": {"type": "tree_wipe", "dur": 1.2}, "_prompt": "C1 RAM+KEVAT seated"},
+    {"src": "shots/01_boat_hook.png",       "start": 58.5, "end": 64.4, "motion": "breathe", "reflection": {"mode": "cosmic", "waterline": 0.5}, "overlays": ["birds"], "transition_in": {"type": "crossfade", "dur": 0.5}, "_prompt": "C10 loop = shot 1"}
+  ],
+  "lyrics": [
+    {"start": 0.0,  "end": 20.4, "text": "केवट ने कहा रघुराई से,\\Nउतराई ना लूँगा हे भगवान"},
+    {"start": 20.4, "end": 26.2, "text": "मैं नदी-नाल का केवट हूँ,"},
+    {"start": 26.2, "end": 31.0, "text": "तुम भवसागर के मालिक हो"},
+    {"start": 31.0, "end": 36.2, "text": "मैं नदी-नाल का केवट हूँ,"},
+    {"start": 36.2, "end": 41.3, "text": "तुम भवसागर के मालिक हो"},
+    {"start": 41.3, "end": 46.8, "text": "मैं इहाँ-वहाँ पार लगाता हूँ,"},
+    {"start": 46.8, "end": 51.8, "text": "तुम उहाँ-वहाँ पार लगा देना।"},
+    {"start": 51.8, "end": 64.4, "text": "केवट ने कहा रघुराई से,\\Nउतराई ना लूँगा हे भगवान"}
+  ]
+}
